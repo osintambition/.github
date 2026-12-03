@@ -45,6 +45,8 @@ Official Mail - hi@osintambition.org
 
 Newsletter - [osintupdates.com](https://osintupdates.com/)
 
+Spiderfootplus - [spiderfootplus.com](https://spiderfootplus.com) — open-source OSINT and attack-surface scanner
+
 GitHub - [https://github.com/osintambition](https://github.com/osintambition)
 
 Twitter - [https://twitter.com/osintambition](https://twitter.com/osintambition)
